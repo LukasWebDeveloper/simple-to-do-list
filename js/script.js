@@ -102,7 +102,6 @@
     completeAllTasks.forEach((button) => {
       button.addEventListener("click", completionAllTasks);
     });
-``
 
   };
 
