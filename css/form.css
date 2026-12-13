@@ -1,0 +1,18 @@
+.form {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    background-color: white;
+    grid-gap: 20px
+}
+
+@media (max-width: 767px) {
+    .form {
+        grid-template-columns: 1fr;
+    }
+}
+
+.input {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
